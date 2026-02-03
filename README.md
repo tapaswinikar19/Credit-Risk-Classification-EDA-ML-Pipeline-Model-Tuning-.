@@ -1,0 +1,2 @@
+# Credit-Risk-Classification-EDA-ML-Pipeline-Model-Tuning-.
+Built a classification model to distinguish risky vs non-risky customers using provided PCA featuresAddressed class imbalance and partitioned data into training, testing and out-of-time sets for robust validation. Trained models on the training set and generated predictions on both testing and holdout datasetsEvaluated performance usingDT and MLALG
